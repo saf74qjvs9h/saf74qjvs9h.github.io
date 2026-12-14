@@ -1,0 +1,1046 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春潮小说_春潮在线阅读平台_都市言情悬疑连载</title>
+<meta name="description" content="春潮小说是专注都市情感与悬疑连载的在线阅读平台，提供春潮小说书库、每日更新榜单、作者投稿入口与会员畅读服务，更新稳定、阅读流畅。">
+<meta name="keywords" content="春潮小说,春潮小说在线阅读,春潮小说平台,都市言情小说,悬疑连载小说">
+<meta name="author" content="春潮小说">
+<meta property="og:title" content="春潮小说_春潮在线阅读平台_都市言情悬疑连载">
+<meta property="og:description" content="春潮小说专注都市情感与悬疑连载，每日更新，支持在线阅读、书架收藏与作者投稿。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231d3b5c'/%3E%3Cpath d='M10 40c8-10 14-2 22-10s14-2 22-10v22H10z' fill='%233aa6b0'/%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1d3b5c;
+  --brand-2:#2b6f8a;
+  --accent:#3aa6b0;
+  --accent-2:#e6a532;
+  --ink:#182430;
+  --ink-2:#3d4c5c;
+  --muted:#6b7b8c;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --line:#dde5ed;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(24,36,48,.08);
+  --shadow-lg:0 18px 44px rgba(24,36,48,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(58,166,176,.28)}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(14px,3vw,28px)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 18px;border-radius:0 0 10px 0;z-index:99}
+.skip:focus{left:0}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:16px;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:10px;
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 6px 14px rgba(29,59,92,.28);
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav a{
+  padding:8px 12px;border-radius:10px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#eaf3f8;color:var(--brand);transform:translateY(-1px)}
+.nav a.active{color:var(--brand);background:#e4eff6}
+.nav-toggle{
+  display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+  width:44px;height:44px;border-radius:12px;font-size:1.2rem;color:var(--brand);cursor:pointer;
+}
+.nav-toggle:hover{background:#eef5f9}
+/* buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 22px;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 22px rgba(43,111,138,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(43,111,138,.38);color:#fff}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:#eef5f9;transform:translateY(-2px);color:var(--brand)}
+.btn-sm{padding:8px 16px;font-size:.86rem}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(58,166,176,.22),transparent 60%),
+    radial-gradient(700px 380px at 0% 110%,rgba(230,165,50,.16),transparent 60%),
+    linear-gradient(160deg,#eef5fa,#e2edf5 70%,#dbe8f2);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(24px,4vw,54px);
+  align-items:center;padding:clamp(38px,6vw,82px) 0 clamp(44px,6vw,90px);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;
+  background:#fff;border:1px solid var(--line);color:var(--brand-2);
+  padding:6px 14px;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.4px;
+}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,3.9vw,3.05rem);line-height:1.24;margin:18px 0 16px;
+  letter-spacing:-.5px;color:var(--brand);font-weight:800;
+}
+h1 .hl{
+  background:linear-gradient(180deg,transparent 62%,rgba(58,166,176,.35) 62%);
+  padding:0 3px;
+}
+.lead{font-size:clamp(1rem,1.35vw,1.12rem);color:var(--ink-2);max-width:56ch;margin:0 0 26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:520px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+  transition:transform .25s,box-shadow .25s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.8);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;right:-8px;bottom:-26px;display:flex;gap:12px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;
+  box-shadow:var(--shadow);max-width:270px;
+}
+.float-card img{width:52px;height:70px;object-fit:cover;border-radius:8px;flex:none}
+.float-card strong{display:block;font-size:.92rem;color:var(--brand)}
+.float-card small{color:var(--muted);font-size:.78rem;line-height:1.5;display:block}
+/* sections */
+section{padding:clamp(44px,6vw,78px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(22px,3vw,38px)}
+.sec-head h2{
+  font-size:clamp(1.42rem,2.5vw,2rem);color:var(--brand);margin:0 0 12px;font-weight:800;letter-spacing:-.3px;
+}
+.sec-head p{margin:0;color:var(--ink-2)}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:700;color:var(--accent);
+  letter-spacing:1.2px;text-transform:uppercase;margin-bottom:8px;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+/* cards grid */
+.grid{display:grid;gap:clamp(16px,2.2vw,24px)}
+.grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.grid-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c8dbe8}
+.card .thumb{position:relative;overflow:hidden;background:#e9f1f7}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:12px;top:12px;background:rgba(29,59,92,.9);color:#fff;
+  font-size:.74rem;font-weight:700;padding:4px 10px;border-radius:999px;backdrop-filter:blur(4px);
+}
+.badge.gold{background:rgba(230,165,50,.94);color:#3a2a05}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;color:var(--brand);line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;font-size:.78rem;color:var(--muted);margin-top:auto;padding-top:8px}
+.card-actions{display:flex;gap:8px;align-items:center;padding:0 18px 16px}
+.act{
+  border:1px solid var(--line);background:#f8fbfd;color:var(--ink-2);border-radius:999px;
+  padding:6px 13px;font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;
+  display:inline-flex;align-items:center;gap:6px;transition:all .2s;
+}
+.act:hover{background:#eaf3f8;color:var(--brand);border-color:#c8dbe8}
+.act.on{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.act.fav.on{background:linear-gradient(135deg,#e6a532,#d98c1a);color:#fff}
+.act .dot{font-size:.95rem;line-height:1}
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:24px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;
+}
+.chip{
+  border:1px solid var(--line);background:#f7fafc;border-radius:999px;padding:7px 15px;
+  font-size:.86rem;font-weight:600;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--accent);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{position:relative;flex:1 1 220px;min-width:200px}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:999px;padding:9px 40px 9px 16px;
+  font-size:.9rem;font-family:inherit;background:#f7fafc;color:var(--ink);transition:all .2s;
+}
+.search-box input:focus{background:#fff;border-color:var(--accent);outline:none;box-shadow:0 0 0 3px rgba(58,166,176,.18)}
+.search-box .ico{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.9rem;pointer-events:none}
+.empty-note{display:none;color:var(--muted);font-size:.92rem;padding:18px 4px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.2vw,24px);counter-reset:s}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  position:relative;transition:transform .28s,box-shadow .28s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.6rem;font-weight:800;color:#c9dbe8;display:block;line-height:1;margin-bottom:10px;
+}
+.step h3{margin:0 0 8px;font-size:1.05rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+/* split feature */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;border:1px solid var(--line)}
+.split h2{font-size:clamp(1.4rem,2.4vw,1.95rem);color:var(--brand);margin:0 0 14px}
+.split ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:12px}
+.split li{display:flex;gap:12px;align-items:flex-start;font-size:.94rem;color:var(--ink-2)}
+.split li .tick{
+  flex:none;width:24px;height:24px;border-radius:8px;background:#e4f2f4;color:var(--brand-2);
+  display:grid;place-items:center;font-size:.8rem;font-weight:800;margin-top:2px;
+}
+/* faq */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:box-shadow .25s,border-color .25s}
+.faq-item.open{border-color:#cfe1ec;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:16px 20px;cursor:pointer;
+  font-family:inherit;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{background:#f6fafc}
+.faq-q .sign{
+  flex:none;width:26px;height:26px;border-radius:50%;background:#eaf3f8;color:var(--brand-2);
+  display:grid;place-items:center;font-size:1rem;font-weight:700;transition:transform .25s,background .25s;
+}
+.faq-item.open .sign{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a p{margin:0;padding:0 20px 18px;font-size:.93rem;color:var(--ink-2)}
+/* numbers band */
+.band{
+  background:linear-gradient(120deg,var(--brand),#194158 55%,#1f5568);
+  color:#eaf3f8;border-radius:22px;padding:clamp(26px,4vw,44px);
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;text-align:center;
+}
+.band b{display:block;font-size:clamp(1.5rem,3vw,2.2rem);color:#fff;line-height:1.2}
+.band span{font-size:.86rem;color:#b9d2e2}
+/* newsletter */
+.subscribe{
+  background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(24px,3.5vw,40px);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,3vw,40px);align-items:center;
+}
+.subscribe form{display:flex;gap:10px;flex-wrap:wrap}
+.subscribe input[type=email]{
+  flex:1 1 220px;border:1px solid var(--line);border-radius:999px;padding:12px 18px;
+  font-family:inherit;font-size:.92rem;background:#f7fafc;color:var(--ink);
+}
+.subscribe input[type=email]:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(58,166,176,.18)}
+.form-note{font-size:.82rem;color:var(--muted);margin-top:10px}
+.form-note.ok{color:#1f7a52;font-weight:700}
+/* footer */
+.site-footer{background:#132a3f;color:#b9c9d8;padding:clamp(38px,5vw,60px) 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:clamp(20px,3vw,38px)}
+.site-footer h3{color:#fff;font-size:.98rem;margin:0 0 14px;letter-spacing:.5px}
+.site-footer p{font-size:.88rem;color:#9fb4c6;margin:0 0 12px}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.site-footer a{color:#c4d5e3;font-size:.88rem;transition:color .2s}
+.site-footer a:hover{color:var(--accent)}
+.footer-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:12px}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;
+  display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8ea5b8;
+}
+/* floating tools */
+.floaters{position:fixed;right:16px;bottom:20px;display:flex;flex-direction:column;gap:10px;z-index:60}
+.floater{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--brand);
+  font-size:1rem;cursor:pointer;box-shadow:var(--shadow);display:grid;place-items:center;transition:all .2s;font-family:inherit;
+}
+.floater:hover{background:var(--brand);color:#fff;transform:translateY(-2px)}
+#toTop{opacity:0;visibility:hidden;transform:translateY(8px)}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);
+  background:var(--brand);color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:all .3s;z-index:80;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(19,42,63,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:20px;z-index:90;opacity:0;visibility:hidden;transition:all .25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:20px;max-width:480px;width:100%;padding:26px;
+  box-shadow:var(--shadow-lg);transform:translateY(10px);transition:transform .25s;max-height:86vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 8px;color:var(--brand);font-size:1.15rem}
+.modal p{font-size:.92rem;color:var(--ink-2);margin:0 0 14px}
+.modal .row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.modal label{display:block;font-size:.85rem;font-weight:700;color:var(--ink-2);margin:12px 0 6px}
+.modal textarea,.modal input[type=text]{
+  width:100%;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-family:inherit;
+  font-size:.92rem;background:#f7fafc;color:var(--ink);resize:vertical;
+}
+.modal textarea:focus,.modal input[type=text]:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(58,166,176,.18)}
+.author-meta{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.author-meta img{width:62px;height:62px;border-radius:50%;object-fit:cover;border:2px solid #e4eff6}
+.author-meta strong{display:block;color:var(--brand)}
+.author-meta small{color:var(--muted)}
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-visual{order:-1;max-width:640px}
+  .float-card{display:none}
+  .grid-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .band{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:grid;place-items:center}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:2px;padding:10px clamp(14px,3vw,28px) 16px;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:12px 14px}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .subscribe{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .floaters{right:10px;bottom:14px}
+  .floater{width:42px;height:42px}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="春潮小说 首页">
+      <span class="mark" aria-hidden="true">潮</span>春潮小说
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#shuku" class="active">春潮书库</a>
+      <a href="#rexie">热门热推</a>
+      <a href="#pingji">编辑评析</a>
+      <a href="#tijian">阅读会员</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#footer">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i>春潮小说 · 每日 08:00 稳定更新</span>
+        <h1 id="heroTitle">春潮小说，让每一段故事都<span class="hl">涌动上岸</span></h1>
+        <p class="lead">春潮小说是一个专注都市情感、悬疑推理与年代故事的在线阅读平台。我们与签约作者共同打磨章节节奏，读者可在春潮小说书库中按题材、更新状态与字数自由筛选，用书架、书签与评论记录自己的追更轨迹。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#shuku">进入春潮书库</a>
+          <a class="btn btn-ghost" href="#tijian">了解会员权益</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,860+</b><span>在架春潮小说作品</span></div>
+          <div class="stat"><b>12.4万</b><span>日活跃追更读者</span></div>
+          <div class="stat"><b>97.6%</b><span>章节准时更新率</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=70" alt="春潮小说线下分享会现场，读者在书店长廊中翻阅连载新书" width="1000" height="750" loading="eager">
+        <div class="float-card">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=200&q=70" alt="春潮小说本周主推作品《雾港三十日》封面插画" width="52" height="70" loading="lazy">
+          <div>
+            <strong>本周主推《雾港三十日》</strong>
+            <small>悬疑连载 · 已更新 42 章 · 评分 9.1</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 书库筛选题材 -->
+  <section id="shuku" aria-labelledby="shukuTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">春潮书库</span>
+        <h2 id="shukuTitle">按题材与更新状态浏览春潮小说</h2>
+        <p>春潮小说书库把作品分为都市情感、悬疑推理、年代群像与轻喜日常四类。你可以用下方的搜索框输入书名或作者，也可以点击题材标签筛选，页面会立即给出结果，无需刷新。</p>
+      </div>
+
+      <div class="filter-bar" role="region" aria-label="春潮小说筛选">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索书名、作者或关键词…" aria-label="搜索春潮小说作品">
+          <span class="ico" aria-hidden="true">🔍</span>
+        </div>
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="都市">都市情感</button>
+        <button class="chip" data-cat="悬疑">悬疑推理</button>
+        <button class="chip" data-cat="年代">年代群像</button>
+        <button class="chip" data-cat="日常">轻喜日常</button>
+      </div>
+
+      <div class="grid grid-3" id="bookGrid">
+        <article class="card" data-cat="悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="春潮小说悬疑连载《雾港三十日》的夜色港口封面插画" width="700" height="438" loading="lazy">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港三十日</h3>
+            <p>货轮失踪、灯塔失明，一位年轻调查记者在三十天内反复穿过同一座雾港。每一步都像被谁提前写好，而春潮小说阅读页的章节注释里，藏着作者留下的线索。</p>
+            <div class="meta"><span>作者：沈砚舟</span><span>悬疑推理</span><span>42 章</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-count="128"><span class="dot">♡</span><span class="num">128</span> 点赞</button>
+            <button class="act fav"><span class="dot">☆</span><span class="txt">收藏</span></button>
+            <button class="act author" data-author="沈砚舟">作者</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="春潮小说都市情感作品《晚风有盐》中城市黄昏与写字楼窗景" width="700" height="438" loading="lazy">
+            <span class="badge gold">编辑力推</span>
+          </div>
+          <div class="card-body">
+            <h3>晚风有盐</h3>
+            <p>三十二岁的急诊科医生与一位带着孩子重新开始的城市规划师，在潮汐涨落的傍晚相遇。春潮小说以贴近生活的细节，写成年人之间克制又明亮的靠近。</p>
+            <div class="meta"><span>作者：顾青禾</span><span>都市情感</span><span>78 章</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-count="264"><span class="dot">♡</span><span class="num">264</span> 点赞</button>
+            <button class="act fav"><span class="dot">☆</span><span class="txt">收藏</span></button>
+            <button class="act author" data-author="顾青禾">作者</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="年代">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509021436665-8f07dbf5bf1d?auto=format&fit=crop&w=700&q=70" alt="春潮小说年代群像《汽笛与木棉花》中的老街与旧式车票" width="700" height="438" loading="lazy">
+            <span class="badge">已完结</span>
+          </div>
+          <div class="card-body">
+            <h3>汽笛与木棉花</h3>
+            <p>上世纪八十年代，一条支线铁路串起三代人的迁徙。春潮小说的年代群像并不喧闹，它用一张车票、一间锅炉房和一场落花，写出普通人被时代轻轻托起的瞬间。</p>
+            <div class="meta"><span>作者：许听澜</span><span>年代群像</span><span>112 章</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-count="391"><span class="dot">♡</span><span class="num">391</span> 点赞</button>
+            <button class="act fav"><span class="dot">☆</span><span class="txt">收藏</span></button>
+            <button class="act author" data-author="许听澜">作者</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日常">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=700&q=70" alt="春潮小说轻喜日常《岸边小饭馆》中的临水露天座位与木桌" width="700" height="438" loading="lazy">
+            <span class="badge">日更</span>
+          </div>
+          <div class="card-body">
+            <h3>岸边小饭馆</h3>
+            <p>开在潮水线旁的小饭馆每晚只做八桌菜。老板不记账，客人留下自己的故事抵饭钱。春潮小说用轻松笔调串起邻里关系，读起来像坐在靠窗的第二张桌子。</p>
+            <div class="meta"><span>作者：温北客</span><span>轻喜日常</span><span>56 章</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-count="176"><span class="dot">♡</span><span class="num">176</span> 点赞</button>
+            <button class="act fav"><span class="dot">☆</span><span class="txt">收藏</span></button>
+            <button class="act author" data-author="温北客">作者</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=70" alt="春潮小说悬疑新作《旧钟楼的第七层》中的老式钟楼与书架" width="700" height="438" loading="lazy">
+            <span class="badge">连载中</span>
+          </div>
+          <div class="card-body">
+            <h3>旧钟楼的第七层</h3>
+            <p>钟楼只有六层图纸，却有人坚称自己上过第七层。修缮师在木梁里找到一本缺页的登记簿，春潮小说以双时间线铺开，让每一次翻页都增加一点重量。</p>
+            <div class="meta"><span>作者：沈砚舟</span><span>悬疑推理</span><span>29 章</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-count="203"><span class="dot">♡</span><span class="num">203</span> 点赞</button>
+            <button class="act fav"><span class="dot">☆</span><span class="txt">收藏</span></button>
+            <button class="act author" data-author="沈砚舟">作者</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="都市">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="春潮小说都市情感《把光借给你》中城市夜归读者形象" width="700" height="438" loading="lazy">
+            <span class="badge gold">高分</span>
+          </div>
+          <div class="card-body">
+            <h3>把光借给你</h3>
+            <p>心理援助热线接线员与夜班公交司机，在一座潮湿的南方城市交换彼此的清醒与疲惫。春潮小说选择用日常对话推进，不刻意煽情，也不回避难题。</p>
+            <div class="meta"><span>作者：顾青禾</span><span>都市情感</span><span>64 章</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" data-count="312"><span class="dot">♡</span><span class="num">312</span> 点赞</button>
+            <button class="act fav"><span class="dot">☆</span><span class="txt">收藏</span></button>
+            <button class="act author" data-author="顾青禾">作者</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的春潮小说作品，换一个书名或题材试试。</p>
+    </div>
+  </section>
+
+  <!-- 热门热推 -->
+  <section id="rexie" class="alt" aria-labelledby="rexieTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">本周热推</span>
+        <h2 id="rexieTitle">春潮小说读者正在追的四本</h2>
+        <p>春潮小说的热推榜每周一更新，依据是章节完读率、评论互动与读者收藏数。榜单只收录更新稳定的连载，避免出现长期断更的作品。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=600&q=70" alt="春潮小说热推榜第一名《潮线以东》书封与灯塔远景" width="600" height="375" loading="lazy"><span class="badge gold">NO.1</span></div>
+          <div class="card-body">
+            <h3>潮线以东</h3>
+            <p>海岸小镇的旧气象站即将撤销，年轻记录员在最后一年里整理出跨越四十年的观测日志，也整理出一段被浪声盖住的往事。</p>
+            <div class="meta"><span>都市情感</span><span>连载 37 章</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=600&q=70" alt="春潮小说热推榜第二名《第七封退稿信》中的书桌与文稿" width="600" height="375" loading="lazy"><span class="badge">NO.2</span></div>
+          <div class="card-body">
+            <h3>第七封退稿信</h3>
+            <p>一位编辑与一位投稿人用七封退稿信互相拆解写作与生活。春潮小说的读评区里，许多读者说这像是写给自己的那封信。</p>
+            <div class="meta"><span>轻喜日常</span><span>连载 51 章</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=70" alt="春潮小说热推榜第三名《潮汐档案》中的老船与岸边码头" width="600" height="375" loading="lazy"><span class="badge">NO.3</span></div>
+          <div class="card-body">
+            <h3>潮汐档案</h3>
+            <p>档案管理员在查一份三十年前的沉船记录时，发现同一天出现了两份日期不同的报告。案件线索与春潮小说的注释区互相印证。</p>
+            <div class="meta"><span>悬疑推理</span><span>连载 44 章</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=600&q=70" alt="春潮小说热推榜第四名《八月潮声》中的书页与木桌" width="600" height="375" loading="lazy"><span class="badge">NO.4</span></div>
+          <div class="card-body">
+            <h3>八月潮声</h3>
+            <p>暑期返乡的乐团指挥与中学合唱团重新排练旧曲目。旋律、蝉鸣与迟到多年的道歉，被春潮小说写成了缓慢升温的三重奏。</p>
+            <div class="meta"><span>年代群像</span><span>已完结 88 章</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 编辑评析 / 如何选书 -->
+  <section id="pingji" aria-labelledby="pingjiTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">编辑评析</span>
+        <h2 id="pingjiTitle">挑一本春潮小说，只需三步</h2>
+        <p>很多新读者第一次来春潮小说，会被上千本作品吓到。我们的编辑给出的方法很简单：先看题材，再看节奏，最后看读者评论区的有效信息。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先定题材边界</h3>
+          <p>想放松就看轻喜日常，想跟人物一起成长就看都市情感。春潮小说的分类页会标注每本书的基调与主要人物关系，避免读完三章才发现不是自己想要的味道。</p>
+        </div>
+        <div class="step">
+          <h3>再看更新与节奏</h3>
+          <p>连载中的春潮小说会显示最近更新时间和近三十天更新频率。悬疑题材建议从最新章节往前读，情感题材适合按顺序读，作者的情绪铺排会完整很多。</p>
+        </div>
+        <div class="step">
+          <h3>最后看评论区</h3>
+          <p>春潮小说的评论区分成剧情讨论、伏笔猜测与角色感受三类。查看高赞长评往往比看简介更有效，因为读者会把节奏问题、人物动机写得更具体。</p>
+        </div>
+      </div>
+
+      <div class="split" style="margin-top:clamp(34px,5vw,60px)">
+        <div>
+          <span class="tag">阅读体验</span>
+          <h2>春潮小说的页面设计，服务于长时间阅读</h2>
+          <p>我们把阅读页的干扰降到最低：正文宽度控制在每行约三十五个汉字，行距与字号可调，夜间模式不偏蓝也不偏黄，护眼模式则降低亮度对比。</p>
+          <ul>
+            <li><span class="tick">✓</span><span>章节加载采用预取策略，翻页时几乎无需等待，弱网环境下也能顺畅读完一节。</span></li>
+            <li><span class="tick">✓</span><span>书架自动记录进度，换设备登录后可从上次读到的段落继续，书签可标记难忘片段。</span></li>
+            <li><span class="tick">✓</span><span>评论区支持按时间或热度排序，作者会定期在置顶位置回复读者的伏笔猜测。</span></li>
+            <li><span class="tick">✓</span><span>整本书可导出为阅读备忘，方便回顾人物关系与关键时间线。</span></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=900&q=70" alt="春潮小说阅读页在平板设备上显示夜间模式与章节列表" width="900" height="720" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 会员 -->
+  <section id="tijian" class="alt" aria-labelledby="tijianTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">阅读会员</span>
+        <h2 id="tijianTitle">春潮小说会员，为追更的人省下时间</h2>
+        <p>会员不是把所有内容锁起来，而是让重度读者获得更顺手的工具。免费用户依然能读完大量春潮小说章节，会员解决的是效率与完整体验的问题。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-body">
+            <h3>基础畅读</h3>
+            <p>解锁全部已完结春潮小说，连载新章提前十二小时可读，同时去掉阅读页广告位，页面更干净。</p>
+            <div class="meta"><span>适合周末集中读</span></div>
+          </div>
+          <div class="card-actions"><span class="act" style="cursor:default">月付 · 18 元</span></div>
+        </div>
+        <div class="card" style="border-color:#c8dbe8;box-shadow:var(--shadow)">
+          <div class="card-body">
+            <h3>追更专享</h3>
+            <p>在基础畅读之上增加书架无限容量、章节更新提醒与作者新章优先推送，追连载的读者最常用。</p>
+            <div class="meta"><span>适合同时在追多本</span></div>
+          </div>
+          <div class="card-actions"><span class="act on" style="cursor:default">季付 · 48 元</span></div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>年度典藏</h3>
+            <p>含全部权益，并附赠每年两次的作者线上交流名额，以及春潮小说年度电子精选集的完整合集。</p>
+            <div class="meta"><span>适合深度读者</span></div>
+          </div>
+          <div class="card-actions"><span class="act" style="cursor:default">年付 · 168 元</span></div>
+        </div>
+      </div>
+
+      <div class="band" style="margin-top:clamp(28px,4vw,48px)">
+        <div><b>1,860+</b><span>在架春潮小说</span></div>
+        <div><b>420</b><span>签约作者长期连载</span></div>
+        <div><b>97.6%</b><span>每月准时更新率</span></div>
+        <div><b>4.8 / 5</b><span>读者阅读体验评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见疑问</span>
+        <h2 id="faqTitle">关于春潮小说的常见问题</h2>
+        <p>以下是读者与作者在春潮小说平台最常问到的几件事，点击问题即可展开回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">春潮小说是完全免费的吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>春潮小说提供大量免费章节，读者不注册也能浏览书库与部分连载。会员主要提供提前阅读、无广告与书架无限容量等体验提升，不影响已公开章节的免费阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一本春潮小说会不会断更？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>作品详情页会展示最近三十天的更新次数与最近更新时间。春潮小说对连续两个月未更新的作品会加上“休眠”标识，读者收藏前可以先看这一项，再结合评论区反馈判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">我想在春潮小说投稿，有字数要求吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议至少准备三万字正文与一份完整大纲，题材不限但需要原创。春潮小说编辑通常会在七个工作日内给出是否继续推进的意见，并附上具体修改方向，而不是简单退回。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在手机和电脑上阅读，进度会同步吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。同一账号登录后，春潮小说会自动同步阅读进度、书签与收藏状态。如果你在飞机上离线阅读，回到有网络的环境后，进度也会在短时间内自动合并。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">春潮小说的评论区会删帖吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会清理剧透他人作品、人身攻击与广告信息，但正常的批评与对节奏、人物动机的讨论都会被保留。春潮小说明确希望评论区是讨论作品本身的地方，而不是情绪宣泄区。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="alt" aria-labelledby="subTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="tag">更新提醒</span>
+          <h2 id="subTitle" style="margin:0 0 10px;color:var(--brand);font-size:clamp(1.35rem,2.2vw,1.8rem)">订阅春潮小说每周书单</h2>
+          <p style="margin:0;color:var(--ink-2)">每周四上午，我们会把当周更新表现最好、读者反馈最集中的春潮小说整理成一封简短信，包含三本推荐与一段编辑手记。不推送营销广告。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="订阅邮箱" required>
+            <button class="btn btn-primary" type="submit">订阅书单</button>
+          </form>
+          <p class="form-note" id="subNote">我们尊重你的收件箱，可随时退订。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="mark" aria-hidden="true" style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#2b6f8a,#3aa6b0);display:grid;place-items:center;color:#fff;font-size:.85rem">潮</span>春潮小说</div>
+        <p>春潮小说是面向中文读者的在线阅读平台，专注都市情感、悬疑推理与年代群像故事的长期连载，坚持稳定更新与认真编辑。</p>
+        <p>合作邮箱：hello@chunchaoxiaoshuo.example<br>投稿邮箱：author@chunchaoxiaoshuo.example</p>
+      </div>
+      <div>
+        <h3>春潮书库</h3>
+        <ul>
+          <li><a href="#shuku">题材筛选</a></li>
+          <li><a href="#rexie">本周热推</a></li>
+          <li><a href="#pingji">编辑评析</a></li>
+          <li><a href="#tijian">会员权益</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>读者服务</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="reportLink">内容反馈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>作者与声明</h3>
+        <ul>
+          <li><a href="#" id="submitLink">我要投稿</a></li>
+          <li><a href="#pingji">写作建议</a></li>
+          <li><a href="#faq">版权说明</a></li>
+          <li><a href="#footer">联系编辑</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 春潮小说 版权所有 · 本站作品均为原创连载</span>
+      <span>页面更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floaters">
+  <button class="floater" id="copyBtn" title="复制本页链接" aria-label="复制本页链接">🔗</button>
+  <button class="floater" id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button class="floater" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"春潮小说",
+  "alternateName":"春潮小说在线阅读平台",
+  "url":"https://www.chunchaoxiaoshuo.example/",
+  "description":"春潮小说是专注都市情感与悬疑连载的中文在线阅读平台，提供书库筛选、每日更新榜单、会员畅读与作者投稿服务。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chunchaoxiaoshuo.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"春潮小说",
+    "url":"https://www.chunchaoxiaoshuo.example/"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* toast */
+  var toastEl = $('#toast'), toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = $('#navToggle'), nav = $('#nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  $$('#nav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+      $$('#nav a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 书库筛选 + 搜索 */
+  var grid = $('#bookGrid');
+  var cards = $$('.card', grid);
+  var chips = $$('.chip');
+  var searchInput = $('#searchInput');
+  var emptyNote = $('#emptyNote');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentCat === 'all' || cat === currentCat);
+      var okQ = (!q || text.indexOf(q) !== -1);
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    emptyNote.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 & 收藏 */
+  $$('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = $('.num', btn), dot = $('.dot', btn);
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var on = btn.classList.toggle('on');
+      num.textContent = on ? base + 1 : base;
+      dot.textContent = on ? '♥' : '♡';
+      if(on) toast('已给《' + btn.closest('.card').querySelector('h3').textContent + '》点赞');
+    });
+  });
+  $$('.act.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var txt = $('.txt', btn), dot = $('.dot', btn);
+      txt.textContent = on ? '已收藏' : '收藏';
+      dot.textContent = on ? '★' : '☆';
+      if(on) toast('已收藏到春潮小说书架');
+    });
+  });
+
+  /* 作者信息弹窗 */
+  var authors = {
+    '沈砚舟': {img:'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&q=70', desc:'悬疑推理作者，擅长以档案、日志与现实时间线构建谜题。在春潮小说连载《雾港三十日》《旧钟楼的第七层》，更新节奏稳定，习惯在章末留下可回溯的细节。'},
+    '顾青禾': {img:'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70', desc:'都市情感作者，曾从事医护与城市研究工作，作品中的人物职业细节扎实。春潮小说签约作者，代表作《晚风有盐》《把光借给你》。'},
+    '许听澜': {img:'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=70', desc:'年代群像作者，偏爱以地方史与家族记忆为线索。在春潮小说完结的长篇《汽笛与木棉花》历时两年写完，编辑评价其笔调克制而厚实。'},
+    '温北客': {img:'https://images.unsplash.com/photo-1531891437562-4301cf35b7e4?auto=format&fit=crop&w=200&q=70', desc:'轻喜日常作者，把沿海小城的饮食习惯写进故事。《岸边小饭馆》在春潮小说连载期间长期位居日常类收藏榜前列。'}
+  };
+  var mask = $('#modalMask'), modalBox = $('#modalBox');
+  function openModal(html){
+    modalBox.innerHTML = html;
+    mask.classList.add('show');
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  $$('.act.author').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.getAttribute('data-author');
+      var info = authors[name] || {img:'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&q=70', desc:'春潮小说签约作者，长期在平台连载原创作品。'};
+      openModal(
+        '<h3 id="modalTitle">作者信息</h3>' +
+        '<div class="author-meta"><img src="'+info.img+'" alt="春潮小说签约作者'+name+'的头像" width="62" height="62" loading="lazy"><div><strong>'+name+'</strong><small>春潮小说签约作者</small></div></div>' +
+        '<p>'+info.desc+'</p>' +
+        '<div class="row"><button class="btn btn-ghost btn-sm" data-close>关闭</button><button class="btn btn-primary btn-sm" data-follow>关注作者</button></div>'
+      );
+      bindModalButtons();
+    });
+  });
+
+  function bindModalButtons(){
+    $$('[data-close]', modalBox).forEach(function(b){ b.addEventListener('click', closeModal); });
+    $$('[data-follow]', modalBox).forEach(function(b){
+      b.addEventListener('click', function(){
+        b.textContent = '已关注';
+        b.classList.remove('btn-primary'); b.classList.add('btn-ghost');
+        toast('关注成功，更新提醒已开启');
+      });
+    });
+  }
+
+  /* FAQ 折叠 */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement, ans = $('.faq-a', item);
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      ans.style.maxHeight = isOpen ? ans.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 订阅 */
+  var subForm = $('#subForm'), subEmail = $('#subEmail'), subNote = $('#subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subNote.textContent = '请输入有效的邮箱地址，例如 reader@example.com。';
+      subNote.classList.remove('ok');
+      toast('邮箱格式不正确');
+      return;
+    }
+    subNote.textContent = '订阅成功，下一期春潮小说书单将在周四送达 ' + v + '。';
+    subNote.classList.add('ok');
+    subEmail.value = '';
+    toast('已加入春潮小说每周书单');
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('已复制本页链接'); }, function(){ fallbackCopy(url); });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy'); toast('已复制本页链接'); }catch(err){ toast('复制失败，请手动复制地址栏'); }
+    document.body.removeChild(ta);
+  }
+  $('#copyBtn').addEventListener('click', copyLink);
+  $('#copyLink').addEventListener('click', function(e){ e.preventDefault(); copyLink(); });
+
+  /* 分享 */
+  $('#shareBtn').addEventListener('click', function(){
+    openModal(
+      '<h3 id="modalTitle">分享春潮小说</h3>' +
+      '<p>把这个页面发给同样在找连载的读者，或复制链接贴到你的书友群。</p>' +
+      '<label for="shareText">页面链接</label>' +
+      '<input type="text" id="shareText" value="'+window.location.href.replace(/"/g,'&quot;')+'" readonly>' +
+      '<div class="row"><button class="btn btn-ghost btn-sm" data-close>关闭</button><button class="btn btn-primary btn-sm" data-copy>复制链接</button></div>'
+    );
+    bindModalButtons();
+    var c = $('[data-copy]', modalBox);
+    if(c) c.addEventListener('click', copyLink);
+  });
+
+  /* 反馈弹窗 */
+  $('#reportLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(
+      '<h3 id="modalTitle">内容反馈</h3>' +
+      '<p>发现春潮小说章节缺段、错字或排版异常，可以直接告诉我们，编辑会在两个工作日内核查。</p>' +
+      '<label for="fbType">反馈类型</label>' +
+      '<input type="text" id="fbType" placeholder="例如：章节加载失败 / 正文错字" >' +
+      '<label for="fbDesc">描述一下</label>' +
+      '<textarea id="fbDesc" rows="4" placeholder="请写明书名与大致章节位置"></textarea>' +
+      '<div class="row"><button class="btn btn-ghost btn-sm" data-close>取消</button><button class="btn btn-primary btn-sm" data-send>提交反馈</button></div>'
+    );
+    bindModalButtons();
+    var s = $('[data-send]', modalBox);
+    if(s) s.addEventListener('click', function(){
+      var desc = $('#fbDesc', modalBox).value.trim();
+      if(!desc){ toast('请先填写反馈描述'); return; }
+      closeModal();
+      toast('反馈已提交，感谢你帮春潮小说变得更可靠');
+    });
+  });
+
+  /* 投稿入口弹窗 */
+  $('#submitLink').addEventListener('click', function(e){
+    e.preventDefault();
+    openModal(
+      '<h3 id="modalTitle">投稿入口</h3>' +
+      '<p>欢迎把原创长篇或中篇投给春潮小说。建议同步准备三万字正文与完整大纲，编辑会在七个工作日内回复。</p>' +
+      '<label for="subName">笔名</label>' +
+      '<input type="text" id="subName" placeholder="你的署名">' +
+      '<label for="subBook">作品名</label>' +
+      '<input type="text" id="subBook" placeholder="例如：潮线以东">' +
+      '<label for="subIntro">一句话简介</label>' +
+      '<textarea id="subIntro" rows="3" placeholder="题材、主要人物与故事走向，三句以内即可"></textarea>' +
+      '<div class="row"><button class="btn btn-ghost btn-sm" data-close>稍后再投</button><button class="btn btn-primary btn-sm" data-submit>提交投稿</button></div>'
+    );
+    bindModalButtons();
+    var sub = $('[data-submit]', modalBox);
+    if(sub) sub.addEventListener('click', function(){
+      var book = $('#subBook', modalBox).value.trim();
+      var name = $('#subName', modalBox).value.trim();
+      if(!name || !book){ toast('请填写笔名与作品名'); return; }
+      closeModal();
+      toast('投稿已收到，春潮小说编辑会尽快联系你');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
